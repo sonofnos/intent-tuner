@@ -1,0 +1,9 @@
+__pycache__/
+.venv/
+*.db
+adapters/
+data/*.csv
+train.log
+.pytest_cache/
+node_modules/
+*.log
